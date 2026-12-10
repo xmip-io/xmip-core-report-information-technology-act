@@ -14,7 +14,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_probes_the_four_exposures_and_the_wire_each_cited_in_section_69() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(InformationTechnologyAct));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&InformationTechnologyAct);
     assert!(probed.title().contains("section 69"), "{}", probed.title());
     assert!(
         probed

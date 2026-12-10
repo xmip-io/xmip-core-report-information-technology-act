@@ -29,6 +29,7 @@ use report::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// The Information Technology Act, section 69.
+#[derive(Clone, Copy, Debug)]
 pub struct InformationTechnologyAct;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[
